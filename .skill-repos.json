@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "系统评价与 Meta 分析全流程技能：从选题评估、样本量计算、文献检索与 PDF 下载、meta分析、统计合并到报告成稿；meta分析方面全面覆盖 RVE + 贝叶斯 NMA + 生存 Meta + TSA + 单组率 Meta + 诊断 Meta等方法，输出森林图、漏斗图、网络 Meta 等 23 种图形。所有分析均提供 R 代码供审稿评阅使用。"
+}
